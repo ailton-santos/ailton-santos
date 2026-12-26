@@ -7,6 +7,7 @@
 - Applied Engineering Specialist at SENAI Institutes of Innovation & Technology: digital twins, BIM, industrial retrofit and automation
 - Generative AI Engineer at WTPA
 - Professional Master's candidate in Civil Engineering (USJT): AI and NLP for construction documentation
+- Languages: Portuguese (native) · English (B2/C1) · Spanish (B2/C1) · German (B1)
 
 <details>
 <summary><b> Languages</b> · 7</summary>
