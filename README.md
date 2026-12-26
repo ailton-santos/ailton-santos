@@ -30,11 +30,11 @@
 
 | Country | Council | Title | ID | Status | Check |
 |:---:|:---|:---|:---|:---|:---:|
-| <img src="https://flagcdn.com/24x18/br.png" width="24" alt="Brazil" title="Brazil"/> | **CONFEA / CREA-SP** | Civil Engineer; Control and Automation Engineer | 2609418620 |  Active | [verify](https://consultaprofissional.confea.org.br/) |
-| <img src="https://flagcdn.com/24x18/br.png" width="24" alt="Brazil" title="Brazil"/> | **CFT / CRT-SP** | Industrial Technician, 9 specialties | – |  Active | [verify](https://corporativo.sinceti.net.br/app/view/sight/externo.php?form=PesquisarProfissionalEmpresa) |
-| <img src="https://flagcdn.com/24x18/br.png" width="24" alt="Brazil" title="Brazil"/> | **COFEN / COREN-SP** | Nursing Technician | 2036558-TE |  Active | [verify](https://www.cofen.gov.br/dados-basicos-profissional/) |
+| <img src="https://flagcdn.com/24x18/br.png" width="24" alt="Brazil" title="Brazil"/> | **[CONFEA](https://www.confea.org.br/) / [CREA-SP](https://www.creasp.org.br/)** | Civil Engineer; Control and Automation Engineer | 2609418620 |  Active | [verify](https://consultaprofissional.confea.org.br/) |
+| <img src="https://flagcdn.com/24x18/br.png" width="24" alt="Brazil" title="Brazil"/> | **[CFT](https://www.cft.org.br/) / [CRT-SP](https://www.crtsp.gov.br/)** | Industrial Technician, 9 specialties | – |  Active | [verify](https://corporativo.sinceti.net.br/app/view/sight/externo.php?form=PesquisarProfissionalEmpresa) |
+| <img src="https://flagcdn.com/24x18/br.png" width="24" alt="Brazil" title="Brazil"/> | **[COFEN](https://www.cofen.gov.br/) / [COREN-SP](https://www.coren-sp.gov.br/)** | Nursing Technician | 2036558-TE |  Active | [verify](https://www.cofen.gov.br/dados-basicos-profissional/) |
 | <img src="https://flagcdn.com/24x18/de.png" width="24" alt="Germany" title="Germany"/> | [**IHK FOSA**](https://www.ihk-fosa.de/) | Mechatroniker | – | Partial equivalence | Official notice (§ 4 BQFG, 2024), copy on request |
-| <img src="https://flagcdn.com/24x18/pt.png" width="24" alt="Portugal" title="Portugal"/> | **OEP** | Engineer, Level 2 (Civil and Electrical) | 104365 |  Reactivation on request | [member search](https://www.ordemdosengenheiros.pt/pt/pesquisa-membros/) |
+| <img src="https://flagcdn.com/24x18/pt.png" width="24" alt="Portugal" title="Portugal"/> | **[OEP](https://www.ordemdosengenheiros.pt/)** | Engineer, Level 2 (Civil and Electrical) | 104365 |  Reactivation on request | [member search](https://www.ordemdosengenheiros.pt/pt/pesquisa-membros/) |
 
 </details>
 
