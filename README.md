@@ -1,86 +1,92 @@
-<div align="center">
-  <img src="https://raw.githubusercontent.com/ailton-santos/ailton-santos/main/Head_Profile.gif" alt="Ailton Santos Banner" width="80%">
-  <p align="center">
-    <sub><em>Architectural Visualization, Concept Art and Development by Ailton Dos Santos</em></sub>
-    &nbsp;
-    <a href="https://www.unrealengine.com/" target="_blank">
-      <img src="https://img.shields.io/badge/Unreal_Engine-313131?style=flat-square&logo=unrealengine&logoColor=white" alt="Unreal Engine" style="vertical-align: middle;">
-    </a>
-  </p>
-</div>
-
-<h1 align="center">Bridging Engineering & Immersive Technology</h1>
-
-<h3 align="center">Let's connect</h3>
-
 <p align="center">
-  <a href="https://linkedin.com/in/ailtonjsantos" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png" alt="LinkedIn" height="30" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.xing.com/profile/Ailton_DosSantos7" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/fr/d/d2/Xing_logo.png" alt="Xing" height="30" />
-  </a>
+  <img src="banner.webp" width="100%" alt="Facade inspection, document retrieval, BIM, digital twin, robotics, solar PV and infusion pump safety"/>
 </p>
 
----
-###  Tech Stack
+# AI Engineering for Industry and Construction
 
-**AI, Data Science & Analytics**
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="30" alt="tensorflow"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" height="30" alt="pytorch"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" height="30"/>
-  <img src="https://registry.npmmirror.com/@lobehub/icons-static-png/1.45.0/files/light/huggingface-color.png" alt="hugging-face" height="30"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="30" alt="pandas"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="30" alt="numpy"/>
-  <img src="https://numfocus.org/wp-content/uploads/2017/11/scipy_logo300x300.png" alt="scipy" height="30"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" height="30" alt="opencv"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/8/88/SpaCy_logo.svg" alt="spacy" height="30"/>
-  <img src="https://www.vectorlogo.zone/logos/apache_hive/apache_hive-icon.svg" alt="hive" height="30"/>
-  <img src="https://images.icon-icons.com/2699/PNG/512/apache_hadoop_logo_icon_169586.png" alt="hadoop" height="30"/>
-  <img src="https://upload.wikimedia.org/wikipedia/en/2/20/Power_BI_logo.svg" alt="power-bi" height="30"/>
-  <img src="https://cdn.worldvectorlogo.com/logos/tableau-software.svg" alt="tableau" height="30"/>
-  <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" height="30"/>
-</p>
+**From PLCs to LLMs: I turn industrial and construction data into working AI systems.**
 
-**BIM & Engineering Tools**
-<p align="left">
-  <img src="https://brandlogos.net/wp-content/uploads/2022/09/autodesk_revit-logo_brandlogos.net_4hpe4-512x512.png" height="30" alt="revit"/>
-  <img src="https://avatars.githubusercontent.com/u/6528209?s=200&v=4" height="30" alt="Dynamo"/>
-  <img src="https://avatars.githubusercontent.com/u/54218710?s=48&v=4" height="30" alt="PyRevit"/>
-  <img src="https://www.citypng.com/public/uploads/preview/unreal-engine-white-logo-png-7017516947713345x5letwbsz.png" height="30" alt="unrealengine"/>
-  <img src="https://www.nirtec.com/wp-content/uploads/2026/01/TiaPortal.webp" height="30" alt="siemens"/>
-  <img src="https://ni.scene7.com/is/image/ni/LabVIEW_152x116?$ni-icon-pm$" alt="labview" height="30"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" height="30"/>
-</p>
+- Applied Engineering Specialist at SENAI Institutes of Innovation & Technology: digital twins, BIM, industrial retrofit and automation
+- Generative AI Engineer at WTPA
+- Professional Master's candidate in Civil Engineering (USJT): AI and NLP for construction documentation
+- Focus: RAG · Computer Vision · Digital Twins · BIM · Industrial Automation · Renewable Energy
 
----
+**Languages:** Portuguese · English · German · Japanese
 
-###  Specialized Portfolio & Project Correlations
+[LinkedIn](https://linkedin.com/in/ailtonjsantos) · [Xing](https://www.xing.com/profile/Ailton_DosSantos7) · [ORCID](https://orcid.org/0009-0004-4794-3206)
 
-| Specialized Field | Key Projects (High Impact) | Extended (Full List) |
-| :--- | :--- | :--- |
-| **AI Engineering** | [Gloss IA](https://github.com/ailton-santos/GlossIA) • [Deep Facade Inspector](https://github.com/ailton-santos/Deep_Facade_Inspector) • [Machine Vision](https://github.com/ailton-santos/MachineVision) • [Cognitive Computing](https://github.com/ailton-santos/CognitiveComputing) | [Predict Flight ML](https://github.com/ailton-santos/PredictFlightML) • [Big Data App](https://github.com/ailton-santos/BigDataApplication) • [Forest Fire Sim](https://github.com/ailton-santos/Forest_Fire_Simulation) • [Fault Forecasting](https://github.com/ailton-santos/Neural_Inline) |
-| **Systems Engineering** | [Robotics](https://github.com/ailton-santos/Robotics-Dynamics-Control)| [Auto Guided Vehicle](https://github.com/ailton-santos/AGVPlan) • [Network Monitoring](https://github.com/ailton-santos/Network_Ids) • [Process Control](https://github.com/ailton-santos/Process_Control) • [MQTT ESP8266](https://github.com/ailton-santos/MQTT_ESP8266) |
-| **Digital Simulators** | [BIM AR Precision](https://github.com/ailton-santos/BIM_AR_Precision) | [Cube Game (Unity)](https://github.com/ailton-santos/CubeGame) • [House Foundation](https://github.com/ailton-santos/Fundation80m2) • [Lean Construction](https://github.com/ailton-santos/leanconstruction) • [Analysis Efforts](https://github.com/ailton-santos/Analysis_Efforts) • [Property Valuation](https://github.com/ailton-santos/PropertyValuation) • [Building Flow](https://github.com/ailton-santos/BuildingFlow) | 
-| **Renewable & Safety** | [Smart-Grid](https://github.com/ailton-santos/SmartGrid) • [NR15 Noise](https://github.com/ailton-santos/Noise_NR15) | [PV Solar Savings](https://github.com/ailton-santos/PVSolarSavings)  •  [Wind Energy](https://github.com/ailton-santos/WindEnergy) |
-| **Software Systems** | [SnackBar (Arch)](https://github.com/ailton-santos/SnackBar) • [File Sharing](https://github.com/ailton-santos/File_Sharing) | [Hamburgueria Marinheiro](https://github.com/ailton-santos/Hamburgueria_Marinheirov1)  •  [Lid Positioning](https://github.com/ailton-santos/LidPositioning)  •  [Patient Record](https://github.com/ailton-santos/NeuralNetworks_PatientRec) |
+## Tech Stack
 
----
+**Programming**<br>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" height="32" alt="Python" title="Python"/> &nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" height="32" alt="C++" title="C++"/> &nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" height="32" alt="C#" title="C#"/> &nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" height="32" alt="TypeScript" title="TypeScript"/> &nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" height="32" alt="JavaScript" title="JavaScript"/> &nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/r/r-original.svg" height="32" alt="R" title="R"/><br>
+Structured Text (SCL) · Ada (SPARK) · SQL
 
-### 🎓 Educational Resources & Training
+**Generative AI**<br>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/huggingface/huggingface-original.svg" height="32" alt="Hugging Face" title="Hugging Face"/><br>
+LLMs · RAG · LangGraph · Milvus
 
-| Category | Available Learning Materials |
-| :--- | :--- |
-| **Applied AI** | [Python for Artificial Intelligence](https://github.com/ailton-santos/Python_AI)  •  [Computer Vision for Building Inspection]  •  [AI Integration in Renewable Energies]  •  [AI Systems for Digital Games]  •  [AI Systems for Digital Games] |
-| **Data Science** |[Python for Data Science](https://github.com/ailton-santos/Python_DataScience)  •  [R for Data Science](https://github.com/ailton-santos/R_DataScience)  •  [Julia](https://github.com/ailton-santos/Julia) |
-| **Full-Stack Development** | [C#](https://github.com/ailton-santos/CSharp_POO)  •  [Front-End](https://github.com/ailton-santos/Front_End_Fundamentals) | 
-| **Engineering** | [Mechatronic Systems](https://github.com/ailton-santos/MechatrProjects)  •  [Electroeletronics](https://github.com/ailton-santos/PBLElectro)  •  [Python for Math](https://github.com/ailton-santos/Python_Math) |
+**Machine Learning & Data**<br>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" height="32" alt="PyTorch" title="PyTorch"/> &nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" height="32" alt="TensorFlow" title="TensorFlow"/> &nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" height="32" alt="scikit-learn" title="scikit-learn"/> &nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" height="32" alt="OpenCV" title="OpenCV"/> &nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" height="32" alt="pandas" title="pandas"/> &nbsp;<img src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/PNG/Power-BI.png" height="32" alt="Power BI" title="Power BI"/> &nbsp;<img src="https://avatars.githubusercontent.com/u/828667?s=200&v=4" height="32" alt="Tableau" title="Tableau"/>
+
+**Cloud & DevOps**<br>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg" height="32" alt="AWS" title="AWS"/> &nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" height="32" alt="Azure" title="Azure"/> &nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" height="32" alt="Google Cloud" title="Google Cloud"/> &nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" height="32" alt="Docker" title="Docker"/> &nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg" height="32" alt="Kubernetes" title="Kubernetes"/> &nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" height="32" alt="Git" title="Git"/>
+
+**Automation & Robotics**<br>
+<img src="https://www.nirtec.com/wp-content/uploads/2026/01/TiaPortal.webp" height="32" alt="TIA Portal" title="TIA Portal"/> &nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/labview/labview-original.svg" height="32" alt="LabVIEW" title="LabVIEW"/> &nbsp;<img src="https://cdn.simpleicons.org/ros/8b949e" height="32" alt="ROS" title="ROS"/><br>
+ROS · ABB · KUKA · Yaskawa · Stäubli
+
+**Mechanical Design**<br>
+<img src="https://user-images.githubusercontent.com/90817926/188202176-50af9d9a-08cd-47fd-a71e-183a914ec23e.png" height="32" alt="SolidWorks" title="SolidWorks"/><br>
+Inventor · PTC Creo
+
+**Simulation & Automotive**<br>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matlab/matlab-original.svg" height="32" alt="MATLAB" title="MATLAB"/> &nbsp;<img src="https://avatars.githubusercontent.com/u/66023092?s=200&v=4" height="32" alt="Ansys" title="Ansys"/><br>
+Simulink · Xcos · Modelica · Vehicle dynamics
+
+**BIM & Structures**<br>
+<img src="https://brandlogos.net/wp-content/uploads/2022/09/autodesk_revit-logo_brandlogos.net_4hpe4-512x512.png" height="32" alt="Revit" title="Revit"/> &nbsp;<img src="https://avatars.githubusercontent.com/u/340946820?s=200&v=4" height="32" alt="AutoCAD" title="AutoCAD"/> &nbsp;<img src="https://avatars.githubusercontent.com/u/242604666?s=200&v=4" height="32" alt="ArchiCAD" title="ArchiCAD"/> &nbsp;<img src="https://avatars.githubusercontent.com/u/6528209?s=200&v=4" height="32" alt="Dynamo" title="Dynamo"/> &nbsp;<img src="https://avatars.githubusercontent.com/u/54218710?s=200&v=4" height="32" alt="pyRevit" title="pyRevit"/><br>
+Tekla Structures · TQS · Navisworks
+
+**Visualization & Digital Twins**<br>
+<img src="https://cdn.simpleicons.org/unrealengine/8b949e" height="32" alt="Unreal Engine" title="Unreal Engine"/> &nbsp;<img src="https://cdn.simpleicons.org/unity/8b949e" height="32" alt="Unity" title="Unity"/><br>
+Twinmotion · NVIDIA Omniverse
+
+**Renewable Energy**<br>
+PVsyst · SolarEdge · On-grid, off-grid and hybrid PV
+
+## Featured Projects
+
+| Project | What it is |
+|:---|:---|
+| [**GlossIA**](https://github.com/ailton-santos/GlossIA) | RAG architecture blueprint for enterprise semantic retrieval |
+| [**Deep_Facade_Inspector**](https://github.com/ailton-santos/Deep_Facade_Inspector) | Computer vision research prototype for building facade diagnostics |
+| [**smart-building-pdm-twin**](https://github.com/ailton-santos/smart-building-pdm-twin) | Predictive maintenance twin for building systems (work in progress) |
+| [**Robotics-Dynamics-Control**](https://github.com/ailton-santos/Robotics-Dynamics-Control) | Manipulator and mobile robot control and path planning in MATLAB |
+| [**QuarterCarSuspension**](https://github.com/ailton-santos/QuarterCarSuspension) | Modelica library comparing passive and magnetorheological dampers |
+| [**MachineVision**](https://github.com/ailton-santos/MachineVision) | Image processing pipelines in MATLAB and C# with OpenCV |
+
+<details>
+<summary><b>More projects</b></summary>
+
+| Field | Repositories |
+|:---|:---|
+| **AI Engineering** | [Cognitive Computing](https://github.com/ailton-santos/CognitiveComputing) · [Predict Flight ML](https://github.com/ailton-santos/PredictFlightML) · [Big Data App](https://github.com/ailton-santos/BigDataApplication) · [Forest Fire Sim](https://github.com/ailton-santos/Forest_Fire_Simulation) · [Fault Forecasting](https://github.com/ailton-santos/Neural_Inline) |
+| **Systems Engineering** | [Auto Guided Vehicle](https://github.com/ailton-santos/AGVPlan) · [Network Monitoring](https://github.com/ailton-santos/Network_Ids) · [Process Control](https://github.com/ailton-santos/Process_Control) · [MQTT ESP8266](https://github.com/ailton-santos/MQTT_ESP8266) |
+| **Digital Simulators** | [BIM AR Precision](https://github.com/ailton-santos/BIM_AR_Precision) · [Cube Game (Unity)](https://github.com/ailton-santos/CubeGame) · [House Foundation](https://github.com/ailton-santos/Fundation80m2) · [Lean Construction](https://github.com/ailton-santos/leanconstruction) · [Analysis Efforts](https://github.com/ailton-santos/Analysis_Efforts) · [Property Valuation](https://github.com/ailton-santos/PropertyValuation) · [Building Flow](https://github.com/ailton-santos/BuildingFlow) |
+| **Renewable & Safety** | [Smart-Grid](https://github.com/ailton-santos/SmartGrid) · [NR15 Noise](https://github.com/ailton-santos/Noise_NR15) · [PV Solar Savings](https://github.com/ailton-santos/PVSolarSavings) · [Wind Energy](https://github.com/ailton-santos/WindEnergy) |
+| **Software Systems** | [SnackBar (Arch)](https://github.com/ailton-santos/SnackBar) · [File Sharing](https://github.com/ailton-santos/File_Sharing) · [Hamburgueria Marinheiro](https://github.com/ailton-santos/Hamburgueria_Marinheirov1) · [Lid Positioning](https://github.com/ailton-santos/LidPositioning) · [Patient Record](https://github.com/ailton-santos/NeuralNetworks_PatientRec) |
+
+</details>
+
+<details>
+<summary><b>Learning Materials</b></summary>
+
+| Category | Repositories |
+|:---|:---|
+| **Applied AI** | [Python for Artificial Intelligence](https://github.com/ailton-santos/Python_AI) |
+| **Data Science** | [Python for Data Science](https://github.com/ailton-santos/Python_DataScience) · [R for Data Science](https://github.com/ailton-santos/R_DataScience) · [Julia](https://github.com/ailton-santos/Julia) |
+| **Full-Stack** | [C#](https://github.com/ailton-santos/CSharp_POO) · [Front-End](https://github.com/ailton-santos/Front_End_Fundamentals) |
+| **Engineering** | [Mechatronic Systems](https://github.com/ailton-santos/MechatrProjects) · [Electrical & Electronics](https://github.com/ailton-santos/PBLElectro) · [Python for Math](https://github.com/ailton-santos/Python_Math) |
 | **Mobile** | [Android Studio](https://github.com/ailton-santos/AndroidStudio_JavaClasses) |
 
----
-
-<p align="center">
-  <em>"The best way to predict the future is to simulate it."</em>
-</p>
+</details>
