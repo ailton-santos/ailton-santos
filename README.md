@@ -78,8 +78,8 @@ LLMs
 
 | Project | What it is |
 |:---|:---|
-| [**GlossIA**](https://github.com/ailton-santos/GlossIA) | RAG architecture blueprint for enterprise semantic retrieval |
-| [**Deep_Facade_Inspector**](https://github.com/ailton-santos/Deep_Facade_Inspector) | Computer vision research prototype for building facade diagnostics |
+| [**GlossIA**](https://github.com/ailton-santos/GlossIA) | RAG architecture blueprint (interfaces and design only) |
+| [**Deep_Facade_Inspector**](https://github.com/ailton-santos/Deep_Facade_Inspector) | Research concept for facade diagnostics (skeleton with simulated results) |
 | [**smart-building-pdm-twin**](https://github.com/ailton-santos/smart-building-pdm-twin) | Predictive maintenance twin for building systems (work in progress) |
 | [**Robotics-Dynamics-Control**](https://github.com/ailton-santos/Robotics-Dynamics-Control) | Manipulator and mobile robot control and path planning in MATLAB |
 | [**QuarterCarSuspension**](https://github.com/ailton-santos/QuarterCarSuspension) | Modelica library comparing passive and magnetorheological dampers |
