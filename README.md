@@ -8,20 +8,35 @@
 - Generative AI Engineer at WTPA
 - Professional Master's candidate in Civil Engineering (USJT): AI and NLP for construction documentation
 
-**Languages:** Portuguese · English · German · Japanese
+<details>
+<summary><b> Languages</b> · 7</summary>
 
-**Professional Registrations**
+| Language | Level |
+|:---|:---:|
+| <img src="https://flagcdn.com/24x18/de.png" width="24" alt="Germany" title="Germany"/> **Deutsch** | B1 |
+| <img src="https://flagcdn.com/24x18/us.png" width="24" alt="United States" title="United States"/> **English** | B2 / C1 |
+| <img src="https://flagcdn.com/24x18/es.png" width="24" alt="Spain" title="Spain"/> **Español** | B2 / C1 |
+| <img src="https://flagcdn.com/24x18/fr.png" width="24" alt="France" title="France"/> **Français** | A2 |
+| <img src="https://flagcdn.com/24x18/br.png" width="24" alt="Brazil" title="Brazil"/> **Português Brasileiro** | Native |
+| <img src="https://flagcdn.com/24x18/cn.png" width="24" alt="China" title="China"/> **官话** | A1 / A2 |
+| <img src="https://flagcdn.com/24x18/jp.png" width="24" alt="Japan" title="Japan"/> **日本語** | A1 |
 
-**Brazil**
-- **CONFEA / CREA-SP** (Engineering and Agronomy): Civil Engineer; Control and Automation Engineer · ID 2609418620 · [verify](https://consultaprofissional.confea.org.br/)
-- **CFT / CRT-SP** (Industrial Technicians): Industrial Technician, 9 specialties · [verify](https://corporativo.sinceti.net.br/app/view/sight/externo.php?form=PesquisarProfissionalEmpresa)
-- **COFEN / COREN-SP** (Nursing): Nursing Technician · ID 2036558-TE · [verify](https://www.cofen.gov.br/dados-basicos-profissional/)
+<sub>Raised with German, English and Brazilian Portuguese.</sub>
 
-**Germany**
-- [**IHK FOSA**](https://www.ihk-fosa.de/): partial equivalence Mechatroniker
+</details>
 
-**Portugal**
-- **OEP** (Ordem dos Engenheiros): Engineer, Level 2 (Civil and Electrical), no. 104365 · reactivation on request · [member search](https://www.ordemdosengenheiros.pt/pt/pesquisa-membros/)
+<details>
+<summary><b>Professional Registrations</b></summary>
+
+| Country | Council | Title | ID | Status | Check |
+|:---:|:---|:---|:---|:---|:---:|
+| <img src="https://flagcdn.com/24x18/br.png" width="24" alt="Brazil" title="Brazil"/> | **CONFEA / CREA-SP** | Civil Engineer; Control and Automation Engineer | 2609418620 |  Active | [verify](https://consultaprofissional.confea.org.br/) |
+| <img src="https://flagcdn.com/24x18/br.png" width="24" alt="Brazil" title="Brazil"/> | **CFT / CRT-SP** | Industrial Technician, 9 specialties | – |  Active | [verify](https://corporativo.sinceti.net.br/app/view/sight/externo.php?form=PesquisarProfissionalEmpresa) |
+| <img src="https://flagcdn.com/24x18/br.png" width="24" alt="Brazil" title="Brazil"/> | **COFEN / COREN-SP** | Nursing Technician | 2036558-TE |  Active | [verify](https://www.cofen.gov.br/dados-basicos-profissional/) |
+| <img src="https://flagcdn.com/24x18/de.png" width="24" alt="Germany" title="Germany"/> | [**IHK FOSA**](https://www.ihk-fosa.de/) | Mechatroniker | – | Partial equivalence | Official notice (§ 4 BQFG, 2024), copy on request |
+| <img src="https://flagcdn.com/24x18/pt.png" width="24" alt="Portugal" title="Portugal"/> | **OEP** | Engineer, Level 2 (Civil and Electrical) | 104365 |  Reactivation on request | [member search](https://www.ordemdosengenheiros.pt/pt/pesquisa-membros/) |
+
+</details>
 
 ## Tech Stack
 
