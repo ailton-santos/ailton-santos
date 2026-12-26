@@ -10,6 +10,19 @@
 
 **Languages:** Portuguese · English · German · Japanese
 
+**Professional Registrations**
+
+**Brazil**
+- **CONFEA / CREA-SP** (Engineering and Agronomy): Civil Engineer; Control and Automation Engineer · ID 2609418620 · [verify](https://consultaprofissional.confea.org.br/)
+- **CFT / CRT-SP** (Industrial Technicians): Industrial Technician, 9 specialties · [verify](https://corporativo.sinceti.net.br/app/view/sight/externo.php?form=PesquisarProfissionalEmpresa)
+- **COFEN / COREN-SP** (Nursing): Nursing Technician · ID 2036558-TE · [verify](https://www.cofen.gov.br/dados-basicos-profissional/)
+
+**Germany**
+- [**IHK FOSA**](https://www.ihk-fosa.de/): partial equivalence Mechatroniker
+
+**Portugal**
+- **OEP** (Ordem dos Engenheiros): Engineer, Level 2 (Civil and Electrical), no. 104365 · reactivation on request · [member search](https://www.ordemdosengenheiros.pt/pt/pesquisa-membros/)
+
 ## Tech Stack
 
 **Programming**<br>
