@@ -21,8 +21,6 @@
 | <img src="https://flagcdn.com/24x18/cn.png" width="24" alt="China" title="China"/> **官话** | A1 / A2 |
 | <img src="https://flagcdn.com/24x18/jp.png" width="24" alt="Japan" title="Japan"/> **日本語** | A1 |
 
-<sub>Raised with German, English and Brazilian Portuguese.</sub>
-
 </details>
 
 <details>
