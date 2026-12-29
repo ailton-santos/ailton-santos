@@ -76,12 +76,12 @@
 
 | Project | What it is |
 |:---|:---|
-| [**QuarterCarSuspension**](https://github.com/ailton-santos/QuarterCarSuspension) | Modelica library comparing passive and magnetorheological dampers |
-| [**Robotics-Dynamics-Control**](https://github.com/ailton-santos/Robotics-Dynamics-Control) | Manipulator and mobile robot control and path planning in MATLAB |
-| [**MachineVision**](https://github.com/ailton-santos/MachineVision) | Image processing pipelines in MATLAB and C# with OpenCV |
-| [**GlossIA**](https://github.com/ailton-santos/GlossIA) | RAG architecture blueprint (interfaces and design only) |
-| [**Deep_Facade_Inspector**](https://github.com/ailton-santos/Deep_Facade_Inspector) | Research concept for facade diagnostics (skeleton with simulated results) |
-| [**smart-building-pdm-twin**](https://github.com/ailton-santos/smart-building-pdm-twin) | Predictive maintenance twin for building systems (work in progress) |
+| [**Vehicle Suspension Simulation**](https://github.com/ailton-santos/QuarterCarSuspension) | Modelica library comparing passive and magnetorheological dampers |
+| [**Robot Control & Path Planning**](https://github.com/ailton-santos/Robotics-Dynamics-Control) | Manipulator and mobile robot control and path planning in MATLAB |
+| [**Industrial Computer Vision**](https://github.com/ailton-santos/MachineVision) | Image processing pipelines in MATLAB and C# with OpenCV |
+| [**GlossIA: RAG Architecture**](https://github.com/ailton-santos/GlossIA) | RAG architecture blueprint (interfaces and design only) |
+| [**AI Facade Inspection**](https://github.com/ailton-santos/Deep_Facade_Inspector) | Research concept for facade diagnostics (skeleton with simulated results) |
+| [**Building Predictive Maintenance Twin**](https://github.com/ailton-santos/smart-building-pdm-twin) | Predictive maintenance twin for building systems (work in progress) |
 
 <details>
 <summary><b>More projects</b></summary>
